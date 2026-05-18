@@ -1,0 +1,22 @@
+CREATE DATABASE QLCuaHang;
+GO
+
+USE QLCuaHang;
+GO
+
+CREATE TABLE TaiKhoan (
+    Username VARCHAR(50) PRIMARY KEY,
+    Password VARCHAR(50) NOT NULL,
+    Role NVARCHAR(20)
+);
+
+CREATE TABLE SanPham (
+    MaSP INT IDENTITY PRIMARY KEY,
+    TenSP NVARCHAR(100),
+    Gia FLOAT,
+    SoLuong INT
+);
+
+
+
+

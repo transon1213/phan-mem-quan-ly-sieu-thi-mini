@@ -1,0 +1,4 @@
+# Bỏ qua các file biên dịch và cấu hình cá nhân của NetBeans
+phanmemquanlysieuthimini/build/
+phanmemquanlysieuthimini/dist/
+phanmemquanlysieuthimini/nbproject/private/
